@@ -45,11 +45,11 @@
 | column name | datatype | details |
 | --- | :-: | --- |
 | `id` | integer | not null, primary key |
-| `liker_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
 | `post_id` | string | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `liker_id` references `users`
+* `user_id` references `users`
 * `post_id` references `posts`
 * index on [:liker_id, :poster_id], unique: true
 * `belongs_to liker`
