@@ -32,18 +32,25 @@
         authorId: 2,
         content: "I totally agree. Try ConnectMe!",      
       }
+    },
+    likes: {
+      1: {
+        id: 1,
+        likerId: 2,
+        postId: 1
+      }
     }
   },
   session: {
     id: 1
   },
+  errors: {
+    login: ["The email and/or password combination isn't connected to an account. Please try again."],
+    signup: ["Please enter your first name."]
+  },
   ui: {
     loading: true/false,
     modal: true/false
-  },
-  errors: {
-    login: ["The email and/or password combination isn't connected to an account. Please try again."],
-    signup: ["Please enter your first name."],
   }
 }
 ```
