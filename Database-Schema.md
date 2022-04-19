@@ -51,6 +51,6 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 * `post_id` references `posts`
-* index on [:liker_id, :poster_id], unique: true
-* `belongs_to liker`
+* index on [:user_id, :post_id], unique: true
+* `belongs_to user`
 * `belongs_to post`
