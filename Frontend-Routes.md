@@ -1,0 +1,12 @@
+* `/`
+  * `Splash`
+* `/`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/profile/:userId`
+  * `ProfileComponent`
+  * `PostIndex`
+    * `PostIndexItem`
+* `/users`
+  * `UserIndex`
+    * `UserIndexItem`
